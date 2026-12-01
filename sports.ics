@@ -7,10 +7,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 COLOR:tomato
 BEGIN:VEVENT
-SEQUENCE:1
+SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -27,17 +27,17 @@ DESCRIPTION:Salkilld vs Saint Denis\n\n• Quillan Salkilld vs Benoît Sain
  Rahiki vs JooSang Yoo - Featherweight\n• Kaan Ofli vs Joanderson Brito -
   Featherweight\n\nVenue: Afterpay Arena\, Sydney Olympic Park NSW Australi
  a\n\nhttps://www.ufc.com/event/ufc-fight-night-february-06-2027
-DTEND:20270207T000000Z
+DTEND:20270207T030000Z
 LOCATION:Afterpay Arena\, Sydney Olympic Park NSW Australia
-DTSTART:20270206T220000Z
+DTSTART:20270207T010000Z
 SUMMARY:🥊 UFC: Salkilld vs Saint Denis
 UID:ufc-6024b102d63e5b48@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:0
+SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -48,20 +48,27 @@ ACTION:DISPLAY
 DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
-DESCRIPTION:Bonfim vs Brady\n\n• Gabriel Bonfim vs Sean Brady - Welterwei
- ght\n\nVenue: Meta APEX\, Las Vegas\, NV United States\n\nhttps://www.ufc.
- com/event/ufc-fight-night-january-23-2027
+DESCRIPTION:Brady vs Bonfim\n\n• Sean Brady vs Gabriel Bonfim - Welterwei
+ ght\n• Pat Sabatini vs Vinicius Oliveira - Featherweight\n• Neil Magny
+  vs Daniil Donchenko - Welterweight\n• Azamat Bekoev vs Eric McConico - 
+ Middleweight\n• Yadier del Valle vs Ezra Elliot - Featherweight\n• Tre
+ nt Miller vs Nick Klein - Middleweight\n• Ramon Taveras vs Roman Puga - 
+ Featherweight\n• Jamall Emmers vs Ramiro Jimenez - Featherweight\n• An
+ na Melisano vs Marina Spasić - Women's Strawweight\n• Ty Miller vs Chri
+ stopher Alvidrez - Welterweight\n• Smilla Sundell vs Melissa Mullins - W
+ omen's Bantamweight\n\nVenue: Meta APEX\, Las Vegas\, NV United States\n\n
+ https://www.ufc.com/event/ufc-fight-night-january-23-2027
 DTEND:20270124T030000Z
 LOCATION:Meta APEX\, Las Vegas\, NV United States
 DTSTART:20270124T010000Z
-SUMMARY:🥊 UFC: Bonfim vs Brady
+SUMMARY:🥊 UFC: Brady vs Bonfim
 UID:ufc-34821260261d58fb@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -82,10 +89,10 @@ SUMMARY:🥊 UFC: Pyfer vs Nickal
 UID:ufc-b02c30df4638a6e1@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:0
+SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -97,8 +104,9 @@ DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Yas Marina Circuit\nAbu Dhabi\, UAE\n\nRace: Sun 06 Dec 2026 13
- :00 UTC\nQualifying: Sat 05 Dec 2026 14:00 UTC\n\nhttps://en.wikipedia.org
- /wiki/2026_Abu_Dhabi_Grand_Prix
+ :00 UTC\nQualifying: Sat 05 Dec 2026 14:00 UTC\n\nWeather: mainly clear\, 
+ 22–29°C\, precip 0%\n\nhttps://en.wikipedia.org/wiki/2026_Abu_Dhabi_Gra
+ nd_Prix
 DTEND:20261206T150000Z
 LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
 DTSTART:20261206T130000Z
@@ -109,32 +117,7 @@ BEGIN:VEVENT
 SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-PT30M
-END:VALARM
-DESCRIPTION:Lusail International Circuit\nLusail\, Qatar\n\nRace: Sun 29 No
- v 2026 16:00 UTC\nQualifying: Sat 28 Nov 2026 18:00 UTC\n\nWeather: mainly
-  clear\, 18–29°C\, precip 9%\n\nhttps://en.wikipedia.org/wiki/2026_Qata
- r_Grand_Prix
-DTEND:20261129T180000Z
-LOCATION:Lusail International Circuit\, Lusail\, Qatar
-DTSTART:20261129T160000Z
-SUMMARY:🏎️ F1: Qatar Grand Prix
-UID:f1-4976c6bc96b7d367@build-calendar-events
-END:VEVENT
-BEGIN:VEVENT
-SEQUENCE:0
-COLOR:tomato
-CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -147,15 +130,17 @@ TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Adesanya vs Magomedov\n\n• Israel Adesanya vs Shara Magomedov
   - Middleweight\n• Ian Machado Garry vs Yaroslav Amosov - Welterweight\n
- • Serghei Spivac vs Mario Pinto - Heavyweight\n• Levan Chokheli vs Isl
- am Dulatov - Welterweight\n• Mairon Santos vs Akbar Abdullaev - Lightwei
- ght\n• Magomed Tuchalov vs Ion Cutelaba - Light Heavyweight\n• Bruno S
- ilva vs Jafel Filho - Flyweight\n• Uran Satybaldiev vs Ivan Gnizditskiy 
- - Light Heavyweight\n• Marco Tulio vs JunYong Park - Middleweight\n• P
- avel Andrusca vs Mahammadali Osmanli - Bantamweight\n• Modestino Rodrigu
- es vs Matthieu Duclos - Middleweight\n• Abdul Hussein vs Hecher Sosa - B
- antamweight\n\nVenue: The Venue\, Riyadh Saudi Arabia\n\nhttps://www.ufc.c
- om/event/ufc-fight-night-december-05-2026
+ • Luke Riley vs Gabriel Santos - Featherweight\n• Levan Chokheli vs Is
+ lam Dulatov - Welterweight\n• Mairon Santos vs Akbar Abdullaev - Lightwe
+ ight\n• Magomed Tuchalov vs Ion Cutelaba - Light Heavyweight\n• Uran S
+ atybaldiev vs Ivan Gnizditskiy - Light Heavyweight\n• Abdul Hussein vs H
+ echer Sosa - Bantamweight\n• Mateusz Rębecki vs Elves Brener - Lightwei
+ ght\n• Modestino Rodrigues vs Matthieu Duclos - Middleweight\n• Bruno 
+ Silva vs Jafel Filho - Flyweight\n• Pavel Andrusca vs Mahammadali Osmanl
+ i - Bantamweight\n• Marco Tulio vs JunYong Park - Middleweight\n• Anva
+ rbek Daniyalbekov vs Robert Bryczek - Middleweight\n\nVenue: The Venue\, R
+ iyadh Saudi Arabia\n\nhttps://www.ufc.com/event/ufc-fight-night-december-0
+ 5-2026
 DTEND:20261205T200000Z
 LOCATION:The Venue\, Riyadh Saudi Arabia
 DTSTART:20261205T180000Z
@@ -163,10 +148,32 @@ SUMMARY:🥊 UFC: Adesanya vs Magomedov
 UID:ufc-ef6679b7489204de@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:0
+COLOR:tomato
+CATEGORIES:Sports
+DTSTAMP:20261201T073306Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.ufc.com/event/ufc-337
+DTEND:20270221T000000Z
+LOCATION:Kia Center\, Orlando\, FL United States
+DTSTART:20270220T220000Z
+SUMMARY:🥊 UFC: TBD vs TBD
+UID:ufc-0602e98b86472f1b@build-calendar-events
+END:VEVENT
+BEGIN:VEVENT
 SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -196,67 +203,10 @@ SUMMARY:🥊 UFC: Rodriguez vs Garcia
 UID:ufc-8331963d8f29858d@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:1
+SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-PT30M
-END:VALARM
-DESCRIPTION:Prochazka vs Stirling\n\n• Jiří Procházka vs Navajo Stirli
- ng - Light Heavyweight\n• Aljamain Sterling vs Kevin Vallejos - Featherw
- eight\n• Dan Hooker vs Brian Ortega - Lightweight\n• Kyoji Horiguchi v
- s Asu Almabayev - Flyweight\n• Jared Cannonier vs Ikram Aliskerov - Midd
- leweight\n• Aleksandre Topuria vs Santiago Luna - Bantamweight\n• Sham
- il Gaziev vs Tallison Teixeira - Heavyweight\n• Amir Albazi vs Alessandr
- o Costa - Flyweight\n• Jake Matthews vs Tahir Abdullayev - Welterweight\
- n• Nikolas Motta vs Dom Mar Fan - Lightweight\n• Diyar Nurgozhay vs Al
- ik Lorenz - Light Heavyweight\n• Shoaib Yousaf vs John Mitchell - Lightw
- eight\n\nVenue: ABHA Arena\, Doha Qatar\n\nhttps://www.ufc.com/event/ufc-f
- ight-night-november-21-2026
-DTEND:20261121T200000Z
-LOCATION:ABHA Arena\, Doha Qatar
-DTSTART:20261121T180000Z
-SUMMARY:🥊 UFC: Prochazka vs Stirling
-UID:ufc-cadc533a84c0050d@build-calendar-events
-END:VEVENT
-BEGIN:VEVENT
-SEQUENCE:1
-COLOR:tomato
-CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-PT30M
-END:VALARM
-DESCRIPTION:Las Vegas Strip Street Circuit\nLas Vegas\, USA\n\nRace: Sun 22
-  Nov 2026 04:00 UTC\nQualifying: Sat 21 Nov 2026 04:00 UTC\n\nWeather: ove
- rcast\, 10–14°C\, precip 0%\n\nhttps://en.wikipedia.org/wiki/2026_Las_V
- egas_Grand_Prix
-DTEND:20261122T060000Z
-LOCATION:Las Vegas Strip Street Circuit\, Las Vegas\, USA
-DTSTART:20261122T040000Z
-SUMMARY:🏎️ F1: Las Vegas Grand Prix
-UID:f1-7e177e3d51a22fb5@build-calendar-events
-END:VEVENT
-BEGIN:VEVENT
-SEQUENCE:1
-COLOR:tomato
-CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -269,10 +219,12 @@ TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Oliveira vs Lopes\n\n• Charles Oliveira vs Diego Lopes - Ligh
  tweight\n• Alex Pereira vs Sergei Pavlovich - Heavyweight\n• Brandon M
- oreno vs Charles Johnson - Flyweight\n• Kyler Phillips vs Ethyn Ewing - 
- Bantamweight\n• Damian Pinas vs Baisangur Susurkaev - Middleweight\n• 
- Quentin Pasley vs Junior Tafa - Light Heavyweight\n\nVenue: T-Mobile Arena
- \, Las Vegas\, NV United States\n\nhttps://www.ufc.com/event/ufc-335
+ oreno vs Charles Johnson - Flyweight\n• Damian Pinas vs Baisangur Susurk
+ aev - Middleweight\n• Kyler Phillips vs Ethyn Ewing - Bantamweight\n• 
+ Jacqueline Cavalcanti vs Michelle Montague - Women's Bantamweight\n• Que
+ ntin Pasley vs Junior Tafa - Light Heavyweight\n• Roque Conceicao vs Nil
+ son Rojas - Flyweight\n\nVenue: T-Mobile Arena\, Las Vegas\, NV United Sta
+ tes\n\nhttps://www.ufc.com/event/ufc-335
 DTEND:20261213T040000Z
 LOCATION:T-Mobile Arena\, Las Vegas\, NV United States
 DTSTART:20261213T020000Z
@@ -280,10 +232,10 @@ SUMMARY:🥊 UFC: Oliveira vs Lopes
 UID:ufc-fbbf2fd01efc792b@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:2
+SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261119T221159Z
+DTSTAMP:20261201T073306Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -296,10 +248,12 @@ TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Van vs Kape\n\n• Joshua Van vs Manel Kape - Flyweight Title\n
  • Carlos Prates vs Michael Morales - Welterweight Interim Title\n• Lan
- ce Gibson Jr. vs Michael Johnson - Lightweight\n• Serhiy Sidey vs Louis 
- Lee Scott - Bantamweight\n• Cam Nelson vs Sean Clancy Jr. - Welterweight
- \n\nVenue: Scotiabank Arena\, Toronto ON Canada\n\nhttps://www.ufc.com/eve
- nt/ufc-336
+ ce Gibson Jr. vs Michael Johnson - Lightweight\n• Tanner Boser vs José 
+ Montanha - Heavyweight\n• Marc-Andre Barriault vs Tresean Gore - Middlew
+ eight\n• Gable Steveson vs Terrance Chatman - Heavyweight\n• Serhiy Si
+ dey vs Louis Lee Scott - Bantamweight\n• Cam Nelson vs Sean Clancy Jr. -
+  Welterweight\n• Julien Leblanc vs Vlasto Čepo - Middleweight\n\nVenue:
+  Scotiabank Arena\, Toronto ON Canada\n\nhttps://www.ufc.com/event/ufc-336
 DTEND:20270131T040000Z
 LOCATION:Scotiabank Arena\, Toronto ON Canada
 DTSTART:20270131T020000Z
