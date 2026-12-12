@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -65,10 +65,10 @@ SUMMARY:🥊 UFC: Brady vs Bonfim
 UID:ufc-34821260261d58fb@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:0
+SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -79,20 +79,24 @@ ACTION:DISPLAY
 DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
-DESCRIPTION:Pyfer vs Nickal\n\n• Joe Pyfer vs Bo Nickal - Middleweight\n\
- nVenue: Rocket Arena\, Cleveland\, OH United States\n\nhttps://www.ufc.com
- /event/ufc-fight-night-february-13-2027
-DTEND:20270214T000000Z
+DESCRIPTION:Pyfer vs Nickal\n\n• Joe Pyfer vs Bo Nickal - Middleweight\n
+ • Cody Garbrandt vs Carlos Vera - Bantamweight\n• Jovan Leka vs Thomas
+  Petersen - Heavyweight\n• Taner Trembley vs Manolo Zecchini - Featherwe
+ ight\n• Mitch Raposo vs Alex Perez - Flyweight\n• Sean King III vs Oll
+ ie Schmid - Featherweight\n• Cezary Oleksiejczuk vs Ryan Loder - Middlew
+ eight\n\nVenue: Rocket Arena\, Cleveland\, OH United States\n\nhttps://www
+ .ufc.com/event/ufc-fight-night-february-13-2027
+DTEND:20270214T030000Z
 LOCATION:Rocket Arena\, Cleveland\, OH United States
-DTSTART:20270213T220000Z
+DTSTART:20270214T010000Z
 SUMMARY:🥊 UFC: Pyfer vs Nickal
 UID:ufc-b02c30df4638a6e1@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:1
+SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -103,55 +107,18 @@ ACTION:DISPLAY
 DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
-DESCRIPTION:Yas Marina Circuit\nAbu Dhabi\, UAE\n\nRace: Sun 06 Dec 2026 13
- :00 UTC\nQualifying: Sat 05 Dec 2026 14:00 UTC\n\nWeather: mainly clear\, 
- 22–29°C\, precip 0%\n\nhttps://en.wikipedia.org/wiki/2026_Abu_Dhabi_Gra
- nd_Prix
-DTEND:20261206T150000Z
-LOCATION:Yas Marina Circuit\, Abu Dhabi\, UAE
-DTSTART:20261206T130000Z
-SUMMARY:🏎️ F1: Abu Dhabi Grand Prix
-UID:f1-bb20ef9f451df866@build-calendar-events
-END:VEVENT
-BEGIN:VEVENT
-SEQUENCE:1
-COLOR:tomato
-CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-P1D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:
-TRIGGER:-PT30M
-END:VALARM
-DESCRIPTION:Adesanya vs Magomedov\n\n• Israel Adesanya vs Shara Magomedov
-  - Middleweight\n• Ian Machado Garry vs Yaroslav Amosov - Welterweight\n
- • Luke Riley vs Gabriel Santos - Featherweight\n• Levan Chokheli vs Is
- lam Dulatov - Welterweight\n• Mairon Santos vs Akbar Abdullaev - Lightwe
- ight\n• Magomed Tuchalov vs Ion Cutelaba - Light Heavyweight\n• Uran S
- atybaldiev vs Ivan Gnizditskiy - Light Heavyweight\n• Abdul Hussein vs H
- echer Sosa - Bantamweight\n• Mateusz Rębecki vs Elves Brener - Lightwei
- ght\n• Modestino Rodrigues vs Matthieu Duclos - Middleweight\n• Bruno 
- Silva vs Jafel Filho - Flyweight\n• Pavel Andrusca vs Mahammadali Osmanl
- i - Bantamweight\n• Marco Tulio vs JunYong Park - Middleweight\n• Anva
- rbek Daniyalbekov vs Robert Bryczek - Middleweight\n\nVenue: The Venue\, R
- iyadh Saudi Arabia\n\nhttps://www.ufc.com/event/ufc-fight-night-december-0
- 5-2026
-DTEND:20261205T200000Z
-LOCATION:The Venue\, Riyadh Saudi Arabia
-DTSTART:20261205T180000Z
-SUMMARY:🥊 UFC: Adesanya vs Magomedov
-UID:ufc-ef6679b7489204de@build-calendar-events
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-06-2027
+DTEND:20270307T030000Z
+LOCATION:Meta APEX\, Las Vegas\, NV United States
+DTSTART:20270307T010000Z
+SUMMARY:🥊 UFC: TBD vs TBD
+UID:ufc-572a0d5520d4775d@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -173,7 +140,7 @@ BEGIN:VEVENT
 SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -203,10 +170,32 @@ SUMMARY:🥊 UFC: Rodriguez vs Garcia
 UID:ufc-8331963d8f29858d@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:2
+SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-27-2027
+DTEND:20270228T030000Z
+LOCATION:Meta APEX\, Las Vegas\, NV United States
+DTSTART:20270228T010000Z
+SUMMARY:🥊 UFC: TBD vs TBD
+UID:ufc-07a774adc8baa903@build-calendar-events
+END:VEVENT
+BEGIN:VEVENT
+SEQUENCE:3
+COLOR:tomato
+CATEGORIES:Sports
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -219,12 +208,15 @@ TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Oliveira vs Lopes\n\n• Charles Oliveira vs Diego Lopes - Ligh
  tweight\n• Alex Pereira vs Sergei Pavlovich - Heavyweight\n• Brandon M
- oreno vs Charles Johnson - Flyweight\n• Damian Pinas vs Baisangur Susurk
- aev - Middleweight\n• Kyler Phillips vs Ethyn Ewing - Bantamweight\n• 
- Jacqueline Cavalcanti vs Michelle Montague - Women's Bantamweight\n• Que
- ntin Pasley vs Junior Tafa - Light Heavyweight\n• Roque Conceicao vs Nil
- son Rojas - Flyweight\n\nVenue: T-Mobile Arena\, Las Vegas\, NV United Sta
- tes\n\nhttps://www.ufc.com/event/ufc-335
+ oreno vs Charles Johnson - Flyweight\n• King Green vs Jared Gordon - Cat
+ chweight\n• Damian Pinas vs Chris Ewert - Light Heavyweight\n• Kyler P
+ hillips vs Ethyn Ewing - Bantamweight\n• Chase Hooper vs Chris Padilla -
+  Lightweight\n• Chris Gutierrez vs Cody Haddon - Bantamweight\n• Quent
+ in Pasley vs Junior Tafa - Catchweight\n• Jacqueline Cavalcanti vs Miche
+ lle Montague - Women's Bantamweight\n• Malcolm Wellmaker vs John Yannis 
+ - Featherweight\n• Angela Hill vs Shanelle Dyer - Women's Strawweight\n
+ • Roque Conceição vs Nilson Rojas - Flyweight\n\nVenue: T-Mobile Arena
+ \, Las Vegas\, NV United States\n\nhttps://www.ufc.com/event/ufc-335
 DTEND:20261213T040000Z
 LOCATION:T-Mobile Arena\, Las Vegas\, NV United States
 DTSTART:20261213T020000Z
@@ -235,7 +227,7 @@ BEGIN:VEVENT
 SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261201T073306Z
+DTSTAMP:20261212T072722Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
