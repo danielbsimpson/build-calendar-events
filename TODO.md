@@ -95,8 +95,8 @@ scaffolding for everything in Milestone 0 already exists as stubs.
         publishing run re-ID'd the 8 already-published UFC events once
         (removed+added; F1's stable IDs unaffected); the hosted feed now carries
         the Jan 30 event as `ufc-c346c24883bcd9a5` ("Van vs Kape").
-- [x] Support unattended scheduled runs (monthly) — GitHub Actions `schedule`
-      (accepts the 60-day inactivity shutdown; re-enable from the Actions tab).
+- [x] Support unattended scheduled runs (daily, updated from monthly) — GitHub Actions `schedule`
+      (accepts the 60-day inactivity shutdown; re-enable from the Actions tab). Also handles UFC `#events-list-upcoming` pagination and verified F1 off-season / cross-year schedules.
 - [x] Runner: cron example + GitHub Actions workflow
       ([.github/workflows/publish-feed.yml](.github/workflows/publish-feed.yml),
       [docs/cron-example.sh](docs/cron-example.sh)). The feed job needs no

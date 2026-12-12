@@ -42,6 +42,12 @@ class Source(ABC):
     #: Set by the @register decorator.
     name: str = "base"
 
+    #: Set to True by fetch() when the upstream schedule was verified healthy
+    #: (e.g. a completed season was parsed) but has no upcoming events in the
+    #: look-ahead window. Lets the feed publish other sources without relaxing
+    #: fail-closed protection against broken scrapers.
+    in_off_season: bool = False
+
     def __init__(self, options: dict | None = None):
         self.options = options or {}
 

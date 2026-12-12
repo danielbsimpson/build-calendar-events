@@ -92,10 +92,16 @@ def build_feed(
             len(in_window),
         )
         if not in_window and not allow_empty:
-            raise EmptySourceError(
-                f"source '{name}' returned no in-window events; refusing to "
-                f"publish without explicit authorization"
-            )
+            if getattr(source, "in_off_season", False):
+                logger.info(
+                    "Source '%s' is in off-season (0 in-window events); continuing",
+                    name,
+                )
+            else:
+                raise EmptySourceError(
+                    f"source '{name}' returned no in-window events; refusing to "
+                    f"publish without explicit authorization"
+                )
         result.sources[name] = len(in_window)
         collection.extend(in_window)
 

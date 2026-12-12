@@ -1,9 +1,9 @@
 """Tests for the UFC source parser (offline, fixture-based)."""
 
-from datetime import timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from calendar_events.sources.ufc import UFCSource
+from calendar_events.sources.ufc import EVENTS_URL, UFCSource
 
 FIXTURE = Path(__file__).parent / "fixtures" / "ufc_events.html"
 FAR_AHEAD = 400_000  # days; keeps far-future fixture events
@@ -76,3 +76,84 @@ def test_external_id_falls_back_to_name_and_date_without_slug():
     card = _card("Some Fight", "").replace('href="/event/"', 'href="/events"')
     event = UFCSource()._parse(card, FAR_AHEAD)[0]
     assert event.external_id.startswith("some-fight-")
+
+
+def test_fetch_follows_upcoming_pagination(monkeypatch):
+    now = datetime.now(timezone.utc)
+    ts1 = int((now + timedelta(days=10)).timestamp())
+    ts2 = int((now + timedelta(days=20)).timestamp())
+    past_ts = int((now - timedelta(days=10)).timestamp())
+
+    page0_html = (
+        '<div id="events-list-upcoming">'
+        + _card("Main Event One", "ufc-401", ts1)
+        + '<a class="button" href="?page=1" rel="next">Load More</a>'
+        + "</div>"
+        + '<div id="events-list-past">'
+        + _card("Old Fight", "ufc-100", past_ts)
+        + '<a class="button" href="?page=99" rel="next">Load More</a>'
+        + "</div>"
+    )
+    page1_html = (
+        '<div id="events-list-upcoming">'
+        + _card("Main Event Two", "ufc-402", ts2)
+        + "</div>"
+    )
+
+    fetched_urls: list[str] = []
+    source = UFCSource()
+    monkeypatch.setattr(source, "_fetch_raw", lambda: page0_html)
+
+    def fake_fetch_page(url: str) -> str:
+        fetched_urls.append(url)
+        assert url == f"{EVENTS_URL}?page=1"
+        return page1_html
+
+    monkeypatch.setattr(source, "_fetch_page", fake_fetch_page)
+
+    events = source.fetch(120)
+    assert [e.external_id for e in events] == ["ufc-401", "ufc-402"]
+    assert fetched_urls == [f"{EVENTS_URL}?page=1"]
+
+
+def test_fetch_stops_at_cutoff_and_deduplicates(monkeypatch):
+    now = datetime.now(timezone.utc)
+    ts_in_1 = int((now + timedelta(days=5)).timestamp())
+    ts_in_2 = int((now + timedelta(days=15)).timestamp())
+    ts_far = int((now + timedelta(days=200)).timestamp())
+
+    pages = {
+        f"{EVENTS_URL}?page=1": (
+            '<div id="events-list-upcoming">'
+            + _card("Main Event One", "ufc-401", ts_in_1)  # duplicate across pages
+            + _card("Main Event Two", "ufc-402", ts_in_2)
+            + '<a class="button" href="?page=2" rel="next">Load More</a>'
+            + "</div>"
+        ),
+        f"{EVENTS_URL}?page=2": (
+            '<div id="events-list-upcoming">'
+            + _card("Far Future Event", "ufc-403", ts_far)
+            + '<a class="button" href="?page=3" rel="next">Load More</a>'
+            + "</div>"
+        ),
+    }
+    page0 = (
+        '<div id="events-list-upcoming">'
+        + _card("Main Event One", "ufc-401", ts_in_1)
+        + '<a class="button" href="?page=1" rel="next">Load More</a>'
+        + "</div>"
+    )
+
+    fetched_urls: list[str] = []
+    source = UFCSource()
+    monkeypatch.setattr(source, "_fetch_raw", lambda: page0)
+
+    def fake_fetch_page(url: str) -> str:
+        fetched_urls.append(url)
+        return pages[url]
+
+    monkeypatch.setattr(source, "_fetch_page", fake_fetch_page)
+
+    events = source.fetch(120)
+    assert [e.external_id for e in events] == ["ufc-401", "ufc-402"]
+    assert fetched_urls == [f"{EVENTS_URL}?page=1", f"{EVENTS_URL}?page=2"]

@@ -1,7 +1,7 @@
 name: Publish sports feed
 
 # Milestone 3 automation: build the combined F1 + UFC subscription feed and
-# publish it to GitHub Pages roughly monthly, plus on demand.
+# publish it to GitHub Pages daily, plus on demand.
 #
 # Prerequisites (one-time, see README "Hosting the feed"):
 #   - Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
@@ -15,9 +15,9 @@ name: Publish sports feed
 
 on:
   schedule:
-    # 07:17 UTC on the 1st of each month (off the top of the hour on purpose,
+    # 07:17 UTC daily (off the top of the hour on purpose,
     # to reduce the chance of a scheduling delay).
-    - cron: "17 7 1 * *"
+    - cron: "17 7 * * *"
   workflow_dispatch:
     inputs:
       allow_empty:

@@ -11,6 +11,8 @@ import logging
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode
 
+import requests
+
 from .. import http
 from ..models import Event
 from .base import Source, register
@@ -42,17 +44,70 @@ class F1Source(Source):
         """Fetch upcoming F1 races (and optionally sessions) within the window."""
         return self._parse(self._fetch_raw(), look_ahead_days)
 
+    def _fetch_season(self, season: str | int) -> dict:
+        """Fetch one season schedule from Jolpica; treat missing future year 404 as empty."""
+        try:
+            return http.get(f"{API_BASE}/{season}.json").json()
+        except requests.HTTPError as exc:
+            if (
+                season != "current"
+                and exc.response is not None
+                and exc.response.status_code == 404
+            ):
+                return {}
+            raise
+
+    @staticmethod
+    def _merge_races(*payloads: dict) -> list[dict]:
+        """Merge RaceTable.Races lists across payloads, deduplicating by (season, round)."""
+        merged: list[dict] = []
+        seen: set[tuple[str | None, str | None]] = set()
+        for payload in payloads:
+            races = payload.get("MRData", {}).get("RaceTable", {}).get("Races", [])
+            for race in races:
+                key = (race.get("season"), race.get("round"))
+                if key in seen:
+                    continue
+                seen.add(key)
+                merged.append(race)
+        return merged
+
     def _fetch_raw(self) -> dict:
-        response = http.get(f"{API_BASE}/current.json")
-        return response.json()
+        now = datetime.now(timezone.utc)
+        current = self._fetch_season("current")
+        payloads = [current]
+
+        table = current.get("MRData", {}).get("RaceTable", {})
+        current_season = str(table.get("season", ""))
+        current_races = table.get("Races", [])
+
+        # Late-season / winter runs can see into next year before current flips.
+        if now.month >= 8 and current_season != str(now.year + 1):
+            payloads.append(self._fetch_season(now.year + 1))
+
+        # On Jan 1 rollover before the new schedule is published, verify the prior
+        # season completed cleanly so we can distinguish off-season from a broken API.
+        if not current_races and current_season == str(now.year):
+            payloads.append(self._fetch_season(now.year - 1))
+
+        return {
+            "MRData": {
+                "RaceTable": {
+                    "season": current_season,
+                    "Races": self._merge_races(*payloads),
+                }
+            }
+        }
 
     def _parse(self, raw: dict, look_ahead_days: int) -> list[Event]:
+        self.in_off_season = False
         include_sessions = bool(self.options.get("include_sessions", False))
         races = raw.get("MRData", {}).get("RaceTable", {}).get("Races", [])
 
         now = datetime.now(timezone.utc)
         cutoff = now + timedelta(days=look_ahead_days)
         events: list[Event] = []
+        race_starts: list[datetime] = []
 
         for race in races:
             season = race["season"]
@@ -63,6 +118,7 @@ class F1Source(Source):
             url = race.get("url")
 
             race_dt = self._parse_utc(race["date"], race.get("time"))
+            race_starts.append(race_dt)
             qualifying_dt = self._session_dt(race.get("Qualifying"))
             sprint_dt = self._session_dt(race.get("Sprint"))
             race_event = Event(
@@ -95,7 +151,14 @@ class F1Source(Source):
                         )
                     )
 
-        return [e for e in events if now <= e.start <= cutoff]
+        in_window = [e for e in events if now <= e.start <= cutoff]
+        if not in_window and race_starts and max(race_starts) < now:
+            self.in_off_season = True
+            logger.info(
+                "F1 season ended (last race %s); no upcoming races published yet",
+                max(race_starts).date().isoformat(),
+            )
+        return in_window
 
     @staticmethod
     def _location(circuit: dict) -> str | None:

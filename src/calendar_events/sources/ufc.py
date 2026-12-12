@@ -23,6 +23,9 @@ from .base import Source, register
 
 BASE_URL = "https://www.ufc.com"
 EVENTS_URL = "https://www.ufc.com/events"
+UPCOMING_SECTION_SELECTOR = "#events-list-upcoming"
+NEXT_PAGE_SELECTOR = "a[rel='next']"
+MAX_PAGES = 10
 
 # Detail-page fight-card selectors (confirmed against live markup 2026-09).
 FIGHT_SELECTOR = ".c-listing-fight"
@@ -39,25 +42,56 @@ _PPV_SLUG = re.compile(r"ufc-\d+")
 class UFCSource(Source):
     def fetch(self, look_ahead_days: int) -> list[Event]:
         """Fetch upcoming UFC events within the look-ahead window."""
-        return self._parse(self._fetch_raw(), look_ahead_days)
+        now = datetime.now(timezone.utc)
+        cutoff = now + timedelta(days=look_ahead_days)
+
+        visited: set[str] = {EVENTS_URL}
+        seen_uids: set[str] = set()
+        collected: list[Event] = []
+
+        page_events, next_url = self._extract_page(self._fetch_raw())
+        while True:
+            for event in page_events:
+                if event.uid not in seen_uids:
+                    seen_uids.add(event.uid)
+                    collected.append(event)
+
+            if (
+                not next_url
+                or next_url in visited
+                or len(visited) >= MAX_PAGES
+                or not page_events
+                or not any(e.start >= now for e in page_events)
+                or all(e.start > cutoff for e in page_events)
+            ):
+                break
+
+            visited.add(next_url)
+            page_events, next_url = self._extract_page(self._fetch_page(next_url))
+
+        in_window = [e for e in collected if now <= e.start <= cutoff]
+        # Enrich only in-window events so detail-page fetches stay bounded.
+        return [self._enrich(e) for e in in_window]
 
     def _fetch_raw(self) -> str:
-        if not http.robots_allows(EVENTS_URL):
-            raise PermissionError(f"robots.txt disallows fetching {EVENTS_URL}")
-        return http.get(EVENTS_URL).text
+        return self._fetch_page(EVENTS_URL)
+
+    def _fetch_page(self, url: str) -> str:
+        if not http.robots_allows(url):
+            raise PermissionError(f"robots.txt disallows fetching {url}")
+        return http.get(url).text
 
     def _fetch_event_page(self, url: str) -> str:
         return http.get(url).text
 
-    def _parse(self, html: str, look_ahead_days: int) -> list[Event]:
+    def _extract_page(self, html: str) -> tuple[list[Event], str | None]:
+        """Parse one schedule page into (events, next_page_url)."""
         ppv_only = bool(self.options.get("ppv_only", False))
         soup = BeautifulSoup(html, "html.parser")
+        container = soup.select_one(UPCOMING_SECTION_SELECTOR) or soup
 
-        now = datetime.now(timezone.utc)
-        cutoff = now + timedelta(days=look_ahead_days)
         events: list[Event] = []
-
-        for card in soup.select(".c-card-event--result"):
+        for card in container.select(".c-card-event--result"):
             try:
                 event = self._parse_card(card)
             except Exception as exc:  # skip a malformed card, keep going
@@ -69,6 +103,15 @@ class UFCSource(Source):
                 continue
             events.append(event)
 
+        next_link = container.select_one(NEXT_PAGE_SELECTOR)
+        href = next_link.get("href") if next_link else None
+        next_url = urljoin(EVENTS_URL, href) if href else None
+        return events, next_url
+
+    def _parse(self, html: str, look_ahead_days: int) -> list[Event]:
+        now = datetime.now(timezone.utc)
+        cutoff = now + timedelta(days=look_ahead_days)
+        events, _ = self._extract_page(html)
         in_window = [e for e in events if now <= e.start <= cutoff]
         # Enrich only in-window events so detail-page fetches stay bounded.
         return [self._enrich(e) for e in in_window]

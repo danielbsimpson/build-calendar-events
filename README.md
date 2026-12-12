@@ -144,7 +144,7 @@ rescheduled event **updates in place** for subscribers instead of duplicating.
 ### Hosting the feed (GitHub Pages)
 
 [`.github/workflows/publish-feed.yml`](.github/workflows/publish-feed.yml)
-rebuilds and publishes the feed to GitHub Pages monthly (and on demand via
+rebuilds and publishes the feed to GitHub Pages daily (and on demand via
 **Run workflow**). One-time setup:
 
 1. Push to a **public** repository (free GitHub Pages requires public repos).
@@ -165,7 +165,7 @@ workflow serializes runs and never touches the hosted feed when a build fails.
 
 > **Heads up:** scheduled GitHub Actions are auto-disabled after 60 days of
 > repository inactivity and can be delayed under load — re-enable them from the
-> Actions tab if a monthly run is skipped.
+> Actions tab if scheduled runs are paused.
 
 ### Subscribing on iPhone
 
@@ -207,7 +207,7 @@ build-calendar-events/
 ├── config.example.yaml         # documented config template
 ├── .env.example                # secret env-var template
 ├── requirements.txt
-├── .github/workflows/          # publish-feed.yml (monthly Pages publish)
+├── .github/workflows/          # publish-feed.yml (daily Pages publish)
 ├── docs/                       # cron-example.sh, agent/domain docs
 ├── data/                       # dedup store + feed state + .ics output (gitignored)
 ├── public/                     # generated feed (public/sports.ics)

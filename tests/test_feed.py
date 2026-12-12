@@ -139,3 +139,31 @@ def test_build_feed_state_is_prepared_but_not_saved(tmp_path, monkeypatch):
     assert not config.feed_state_file.exists()
     result.state.save()
     assert FeedState(config.feed_state_file).known_uids()
+
+
+def test_build_feed_allows_verified_off_season_source(tmp_path, monkeypatch):
+    off_season_f1 = _FakeSource([])
+    off_season_f1.in_off_season = True
+    _patch_sources(
+        monkeypatch,
+        {
+            "f1": off_season_f1,
+            "ufc": _FakeSource([_event("Fight", 10, "ufc")]),
+        },
+    )
+    config = _config(tmp_path, ["f1", "ufc"])
+
+    result = feed.build_feed(config)
+    assert result.sources == {"f1": 0, "ufc": 1}
+    assert result.total == 1
+
+    # Unverified empty source still fails closed without allow_empty=True.
+    _patch_sources(
+        monkeypatch,
+        {
+            "f1": _FakeSource([]),
+            "ufc": _FakeSource([_event("Fight", 10, "ufc")]),
+        },
+    )
+    with pytest.raises(feed.EmptySourceError):
+        feed.build_feed(config)
