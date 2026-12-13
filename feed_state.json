@@ -1,15 +1,6 @@
 {
   "version": 1,
   "events": {
-    "ufc-fbbf2fd01efc792b@build-calendar-events": {
-      "title": "\ud83e\udd4a UFC: Oliveira vs Lopes",
-      "start": "2026-12-13T02:00:00+00:00",
-      "source": "ufc",
-      "content_hash": "e44cca7f0ecaafd24250fd5078a7e811beb873f1",
-      "sequence": 3,
-      "first_seen": "2026-10-25T13:27:53.636389+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
-    },
     "ufc-8331963d8f29858d@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Rodriguez vs Garcia",
       "start": "2027-01-17T01:00:00+00:00",
@@ -17,7 +8,7 @@
       "content_hash": "946ec818e904088193b36931982d491ef615b9cc",
       "sequence": 1,
       "first_seen": "2026-10-25T13:27:53.636389+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     },
     "ufc-34821260261d58fb@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Brady vs Bonfim",
@@ -26,16 +17,16 @@
       "content_hash": "97fd7e25649271dd74b3292475d61243cf617090",
       "sequence": 1,
       "first_seen": "2026-11-19T22:11:59.536517+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     },
     "ufc-c346c24883bcd9a5@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Van vs Kape",
-      "start": "2027-01-31T02:00:00+00:00",
+      "start": "2027-01-31T01:00:00+00:00",
       "source": "ufc",
-      "content_hash": "9cca0c0e6d43c8f62da09679bc89a69e6bc2d6bf",
-      "sequence": 3,
+      "content_hash": "b7856c414847c06e9cf8b86401aba02f50a6d764",
+      "sequence": 4,
       "first_seen": "2026-10-25T13:27:53.636389+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     },
     "ufc-6024b102d63e5b48@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Salkilld vs Saint Denis",
@@ -44,7 +35,7 @@
       "content_hash": "f4f34ca126399d43e3cd136a71ec13bb09104d63",
       "sequence": 2,
       "first_seen": "2026-10-25T13:27:53.636389+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     },
     "ufc-b02c30df4638a6e1@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Pyfer vs Nickal",
@@ -53,16 +44,16 @@
       "content_hash": "201407edc34c74d313855c5688c69ff9b2c73b92",
       "sequence": 1,
       "first_seen": "2026-11-19T22:11:59.536517+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     },
     "ufc-0602e98b86472f1b@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: TBD vs TBD",
-      "start": "2027-02-20T22:00:00+00:00",
+      "start": "2027-02-21T01:00:00+00:00",
       "source": "ufc",
-      "content_hash": "62d60f0157f9b06dea85544edb7863a314efb73a",
-      "sequence": 0,
+      "content_hash": "9e902574cafefcbab77dab07664e58cccdeb2a3d",
+      "sequence": 1,
       "first_seen": "2026-12-01T07:33:06.688348+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     },
     "ufc-07a774adc8baa903@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: TBD vs TBD",
@@ -71,7 +62,7 @@
       "content_hash": "8555e46d690a81168780a20e2603fc192ab1aef7",
       "sequence": 0,
       "first_seen": "2026-12-12T07:27:22.056202+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     },
     "ufc-572a0d5520d4775d@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: TBD vs TBD",
@@ -80,7 +71,16 @@
       "content_hash": "18c82bb9ac92a5a37852104d6cdc150d036433c1",
       "sequence": 0,
       "first_seen": "2026-12-12T07:27:22.056202+00:00",
-      "last_seen": "2026-12-12T07:27:22.056202+00:00"
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
+    },
+    "ufc-d3db08e4b37fca5a@build-calendar-events": {
+      "title": "\ud83e\udd4a UFC: TBD vs TBD",
+      "start": "2027-03-28T02:00:00+00:00",
+      "source": "ufc",
+      "content_hash": "43ed83b51c82238d215f171e13c7abb11bef582b",
+      "sequence": 0,
+      "first_seen": "2026-12-13T07:27:43.233086+00:00",
+      "last_seen": "2026-12-13T07:27:43.233086+00:00"
     }
   }
 }
