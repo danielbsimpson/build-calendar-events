@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -68,7 +68,7 @@ BEGIN:VEVENT
 SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -96,7 +96,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -118,7 +118,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -162,10 +162,10 @@ SUMMARY:🥊 UFC: Strickland vs Imavov
 UID:ufc-0602e98b86472f1b@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:1
+SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -179,15 +179,14 @@ END:VALARM
 DESCRIPTION:Rodriguez vs Garcia\n\n• Yair Rodriguez vs Steve Garcia - Fea
  therweight\n• Daniel Rodriguez vs Roberto Soldić - Welterweight\n• Ge
  off Neal vs Chris Curtis - Welterweight\n• Chidi Njokuani vs Ignacio Bah
- amondes - Welterweight\n• Ryan Spann vs Louie Sutherland - Heavyweight\n
- • Kennedy Nzechukwu vs Elisha Ellison - Heavyweight\n• Gilbert Urbina 
- vs Robert Valentin - Middleweight\n• Alden Coria vs Michael Aljarouj - F
- lyweight\n• Diego Ferreira vs MarQuel Mederos - Lightweight\n• Magomed
-  Zaynukov vs Piero Guaylupo - Lightweight\n• John Garza vs Toshiomi Kaza
- ma - Bantamweight\n• Steven Asplund vs Gokhan Saricam - Heavyweight\n•
-  Sam Hughes vs Karolina Kowalkiewicz - Women's Strawweight\n\nVenue: Ameri
- can Airlines Center\, Dallas\, TX United States\n\nhttps://www.ufc.com/eve
- nt/ufc-fight-night-january-16-2027
+ amondes - Welterweight\n• Diego Ferreira vs MarQuel Mederos - Lightweigh
+ t\n• Magomed Zaynukov vs Piero Guaylupo - Lightweight\n• Ryan Spann vs
+  Louie Sutherland - Heavyweight\n• Kennedy Nzechukwu vs Elisha Ellison -
+  Heavyweight\n• Gilbert Urbina vs Robert Valentin - Middleweight\n• Al
+ den Coria vs Michael Aljarouj - Flyweight\n• John Garza vs Toshiomi Kaza
+ ma - Bantamweight\n• Steven Asplund vs Gokhan Saricam - Heavyweight\n\nV
+ enue: American Airlines Center\, Dallas\, TX United States\n\nhttps://www.
+ ufc.com/event/ufc-fight-night-january-16-2027
 DTEND:20270117T030000Z
 LOCATION:American Airlines Center\, Dallas\, TX United States
 DTSTART:20270117T010000Z
@@ -198,7 +197,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -220,7 +219,7 @@ BEGIN:VEVENT
 SEQUENCE:4
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261214T074045Z
+DTSTAMP:20261215T073049Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
