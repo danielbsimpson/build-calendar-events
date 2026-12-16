@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -65,10 +65,10 @@ SUMMARY:🥊 UFC: Brady vs Bonfim
 UID:ufc-34821260261d58fb@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:1
+SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -80,12 +80,13 @@ DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Pyfer vs Nickal\n\n• Joe Pyfer vs Bo Nickal - Middleweight\n
- • Cody Garbrandt vs Carlos Vera - Bantamweight\n• Jovan Leka vs Thomas
-  Petersen - Heavyweight\n• Taner Trembley vs Manolo Zecchini - Featherwe
- ight\n• Mitch Raposo vs Alex Perez - Flyweight\n• Sean King III vs Oll
- ie Schmid - Featherweight\n• Cezary Oleksiejczuk vs Ryan Loder - Middlew
- eight\n\nVenue: Rocket Arena\, Cleveland\, OH United States\n\nhttps://www
- .ufc.com/event/ufc-fight-night-february-13-2027
+ • Cody Garbrandt vs Carlos Vera - Bantamweight\n• Manon Fiorot vs Wang
+  Cong - Women's Flyweight\n• Jovan Leka vs Thomas Petersen - Heavyweight
+ \n• Taner Trembley vs Manolo Zecchini - Featherweight\n• Mitch Raposo 
+ vs Alex Perez - Flyweight\n• Sean King III vs Ollie Schmid - Featherweig
+ ht\n• Cezary Oleksiejczuk vs Ryan Loder - Middleweight\n\nVenue: Rocket 
+ Arena\, Cleveland\, OH United States\n\nhttps://www.ufc.com/event/ufc-figh
+ t-night-february-13-2027
 DTEND:20270214T030000Z
 LOCATION:Rocket Arena\, Cleveland\, OH United States
 DTSTART:20270214T010000Z
@@ -96,7 +97,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -118,7 +119,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -137,10 +138,10 @@ SUMMARY:🥊 UFC: TBD vs TBD
 UID:ufc-572a0d5520d4775d@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:2
+SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -153,8 +154,8 @@ TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Strickland vs Imavov\n\n• Sean Strickland vs Nassourdine Imav
  ov - Middleweight Title\n• Jorge Masvidal vs Mike Perry - Welterweight\n
- \nVenue: Kia Center\, Orlando\, FL United States\n\nhttps://www.ufc.com/ev
- ent/ufc-337
+ • Charles Jourdain vs Rob Font - Bantamweight\n\nVenue: Kia Center\, Orl
+ ando\, FL United States\n\nhttps://www.ufc.com/event/ufc-337
 DTEND:20270221T030000Z
 LOCATION:Kia Center\, Orlando\, FL United States
 DTSTART:20270221T010000Z
@@ -162,10 +163,10 @@ SUMMARY:🥊 UFC: Strickland vs Imavov
 UID:ufc-0602e98b86472f1b@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:2
+SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -177,16 +178,17 @@ DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Rodriguez vs Garcia\n\n• Yair Rodriguez vs Steve Garcia - Fea
- therweight\n• Daniel Rodriguez vs Roberto Soldić - Welterweight\n• Ge
- off Neal vs Chris Curtis - Welterweight\n• Chidi Njokuani vs Ignacio Bah
- amondes - Welterweight\n• Diego Ferreira vs MarQuel Mederos - Lightweigh
- t\n• Magomed Zaynukov vs Piero Guaylupo - Lightweight\n• Ryan Spann vs
-  Louie Sutherland - Heavyweight\n• Kennedy Nzechukwu vs Elisha Ellison -
-  Heavyweight\n• Gilbert Urbina vs Robert Valentin - Middleweight\n• Al
- den Coria vs Michael Aljarouj - Flyweight\n• John Garza vs Toshiomi Kaza
- ma - Bantamweight\n• Steven Asplund vs Gokhan Saricam - Heavyweight\n\nV
- enue: American Airlines Center\, Dallas\, TX United States\n\nhttps://www.
- ufc.com/event/ufc-fight-night-january-16-2027
+ therweight\n• Daniel Rodriguez vs Roberto Soldić - Welterweight\n• Ch
+ idi Njokuani vs Ignacio Bahamondes - Welterweight\n• Geoff Neal vs Chris
+  Curtis - Welterweight\n• Diego Ferreira vs MarQuel Mederos - Lightweigh
+ t\n• Magomed Zaynukov vs Piero Guaylupo - Lightweight\n• Steven Asplun
+ d vs Gokhan Saricam - Heavyweight\n• Gilbert Urbina vs Robert Valentin -
+  Middleweight\n• Ryan Spann vs Louie Sutherland - Heavyweight\n• Alden
+  Coria vs Michael Aljarouj - Flyweight\n• Kennedy Nzechukwu vs Elisha El
+ lison - Heavyweight\n• Sam Hughes vs Karolina Kowalkiewicz - Women's Str
+ awweight\n• John Garza vs Toshiomi Kazama - Bantamweight\n\nVenue: Ameri
+ can Airlines Center\, Dallas\, TX United States\n\nhttps://www.ufc.com/eve
+ nt/ufc-fight-night-january-16-2027
 DTEND:20270117T030000Z
 LOCATION:American Airlines Center\, Dallas\, TX United States
 DTSTART:20270117T010000Z
@@ -197,7 +199,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -216,10 +218,10 @@ SUMMARY:🥊 UFC: TBD vs TBD
 UID:ufc-07a774adc8baa903@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:4
+SEQUENCE:5
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261215T073049Z
+DTSTAMP:20261216T072312Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -231,11 +233,11 @@ DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Van vs Kape\n\n• Joshua Van vs Manel Kape - Flyweight Title\n
- • Carlos Prates vs Michael Morales - Welterweight Interim Title\n• Lan
- ce Gibson Jr. vs Michael Johnson - Lightweight\n• Tanner Boser vs José 
- Montanha - Heavyweight\n• Marc-Andre Barriault vs Tresean Gore - Middlew
- eight\n• Gable Steveson vs Terrance Chatman - Heavyweight\n• Serhiy Si
- dey vs Louis Lee Scott - Bantamweight\n• Cam Nelson vs Sean Clancy Jr. -
+ • Carlos Prates vs Michael Morales - Welterweight Interim Title\n• Gab
+ le Steveson vs Terrance Chatman - Heavyweight\n• Lance Gibson Jr. vs Mic
+ hael Johnson - Lightweight\n• Marc-Andre Barriault vs Tresean Gore - Mid
+ dleweight\n• Serhiy Sidey vs Louis Lee Scott - Bantamweight\n• Tanner 
+ Boser vs José Montanha - Heavyweight\n• Cam Nelson vs Sean Clancy Jr. -
   Welterweight\n• Julien Leblanc vs Vlasto Čepo - Middleweight\n\nVenue:
   Scotiabank Arena\, Toronto ON Canada\n\nhttps://www.ufc.com/event/ufc-336
 DTEND:20270131T030000Z

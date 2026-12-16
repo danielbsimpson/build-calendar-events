@@ -5,10 +5,10 @@
       "title": "\ud83e\udd4a UFC: Rodriguez vs Garcia",
       "start": "2027-01-17T01:00:00+00:00",
       "source": "ufc",
-      "content_hash": "8553f3db5aa9bda9074410b31e677f834d2c945b",
-      "sequence": 2,
+      "content_hash": "ce17c069fc9b5998db0e9e38582b5f3a64ac6758",
+      "sequence": 3,
       "first_seen": "2026-10-25T13:27:53.636389+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-34821260261d58fb@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Brady vs Bonfim",
@@ -17,16 +17,16 @@
       "content_hash": "97fd7e25649271dd74b3292475d61243cf617090",
       "sequence": 1,
       "first_seen": "2026-11-19T22:11:59.536517+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-c346c24883bcd9a5@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Van vs Kape",
       "start": "2027-01-31T01:00:00+00:00",
       "source": "ufc",
-      "content_hash": "b7856c414847c06e9cf8b86401aba02f50a6d764",
-      "sequence": 4,
+      "content_hash": "0cc05394551be99a171e4869048c490d87034f69",
+      "sequence": 5,
       "first_seen": "2026-10-25T13:27:53.636389+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-6024b102d63e5b48@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Salkilld vs Saint Denis",
@@ -35,25 +35,25 @@
       "content_hash": "f4f34ca126399d43e3cd136a71ec13bb09104d63",
       "sequence": 2,
       "first_seen": "2026-10-25T13:27:53.636389+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-b02c30df4638a6e1@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Pyfer vs Nickal",
       "start": "2027-02-14T01:00:00+00:00",
       "source": "ufc",
-      "content_hash": "201407edc34c74d313855c5688c69ff9b2c73b92",
-      "sequence": 1,
+      "content_hash": "8ddfd4e9e6c11c7cf73fc50e7e1d206a3e44ae0d",
+      "sequence": 2,
       "first_seen": "2026-11-19T22:11:59.536517+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-0602e98b86472f1b@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: Strickland vs Imavov",
       "start": "2027-02-21T01:00:00+00:00",
       "source": "ufc",
-      "content_hash": "e9264da07cba71206a7a57bc1943b0e4ee7e3a0e",
-      "sequence": 2,
+      "content_hash": "82aa70dbea8f1850fb0770ff82c28861aa5021b6",
+      "sequence": 3,
       "first_seen": "2026-12-01T07:33:06.688348+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-07a774adc8baa903@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: TBD vs TBD",
@@ -62,7 +62,7 @@
       "content_hash": "8555e46d690a81168780a20e2603fc192ab1aef7",
       "sequence": 0,
       "first_seen": "2026-12-12T07:27:22.056202+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-572a0d5520d4775d@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: TBD vs TBD",
@@ -71,7 +71,7 @@
       "content_hash": "18c82bb9ac92a5a37852104d6cdc150d036433c1",
       "sequence": 0,
       "first_seen": "2026-12-12T07:27:22.056202+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     },
     "ufc-d3db08e4b37fca5a@build-calendar-events": {
       "title": "\ud83e\udd4a UFC: TBD vs TBD",
@@ -80,7 +80,7 @@
       "content_hash": "43ed83b51c82238d215f171e13c7abb11bef582b",
       "sequence": 0,
       "first_seen": "2026-12-13T07:27:43.233086+00:00",
-      "last_seen": "2026-12-15T07:30:49.469041+00:00"
+      "last_seen": "2026-12-16T07:23:12.417904+00:00"
     }
   }
 }
