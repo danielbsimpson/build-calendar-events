@@ -7,10 +7,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 COLOR:tomato
 BEGIN:VEVENT
-SEQUENCE:2
+SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -23,10 +23,13 @@ TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Salkilld vs Saint Denis\n\n• Quillan Salkilld vs Benoît Sain
  t Denis - Lightweight\n• Bogdan Guskov vs Robert Whittaker - Light Heavy
- weight\n• Jonathan Micallef vs Sam Patterson - Welterweight\n• Marwan 
- Rahiki vs JooSang Yoo - Featherweight\n• Kaan Ofli vs Joanderson Brito -
-  Featherweight\n\nVenue: Afterpay Arena\, Sydney Olympic Park NSW Australi
- a\n\nhttps://www.ufc.com/event/ufc-fight-night-february-06-2027
+ weight\n• Modestas Bukauskas vs Jimmy Crute - Light Heavyweight\n• Nin
+ a Milošević vs Josiane Nunes - Women's Bantamweight\n• Ben Johnston vs
+  Preston La Grange - Middleweight\n• Jonathan Micallef vs Sam Patterson 
+ - Welterweight\n• Marwan Rahiki vs JooSang Yoo - Featherweight\n• Kaan
+  Ofli vs Joanderson Brito - Featherweight\n\nVenue: Afterpay Arena\, Sydne
+ y Olympic Park NSW Australia\n\nhttps://www.ufc.com/event/ufc-fight-night-
+ february-06-2027
 DTEND:20270207T030000Z
 LOCATION:Afterpay Arena\, Sydney Olympic Park NSW Australia
 DTSTART:20270207T010000Z
@@ -34,10 +37,10 @@ SUMMARY:🥊 UFC: Salkilld vs Saint Denis
 UID:ufc-6024b102d63e5b48@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:1
+SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -51,13 +54,14 @@ END:VALARM
 DESCRIPTION:Brady vs Bonfim\n\n• Sean Brady vs Gabriel Bonfim - Welterwei
  ght\n• Pat Sabatini vs Vinicius Oliveira - Featherweight\n• Neil Magny
   vs Daniil Donchenko - Welterweight\n• Azamat Bekoev vs Eric McConico - 
- Middleweight\n• Yadier del Valle vs Ezra Elliot - Featherweight\n• Tre
- nt Miller vs Nick Klein - Middleweight\n• Ramon Taveras vs Roman Puga - 
- Featherweight\n• Jamall Emmers vs Ramiro Jimenez - Featherweight\n• An
- na Melisano vs Marina Spasić - Women's Strawweight\n• Ty Miller vs Chri
- stopher Alvidrez - Welterweight\n• Smilla Sundell vs Melissa Mullins - W
- omen's Bantamweight\n\nVenue: Meta APEX\, Las Vegas\, NV United States\n\n
- https://www.ufc.com/event/ufc-fight-night-january-23-2027
+ Middleweight\n• Yadier del Valle vs Ezra Elliot - Featherweight\n• Dam
+ ian Piwowarczyk vs Felipe Franco - Light Heavyweight\n• Trent Miller vs 
+ Nick Klein - Middleweight\n• Ramon Taveras vs Roman Puga - Featherweight
+ \n• Jamall Emmers vs Ramiro Jimenez - Featherweight\n• Anna Melisano v
+ s Marina Spasić - Women's Strawweight\n• Ty Miller vs Christopher Alvid
+ rez - Welterweight\n• Smilla Sundell vs Melissa Mullins - Women's Bantam
+ weight\n\nVenue: Meta APEX\, Las Vegas\, NV United States\n\nhttps://www.u
+ fc.com/event/ufc-fight-night-january-23-2027
 DTEND:20270124T030000Z
 LOCATION:Meta APEX\, Las Vegas\, NV United States
 DTSTART:20270124T010000Z
@@ -68,7 +72,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -97,7 +101,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -119,7 +123,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -138,10 +142,10 @@ SUMMARY:🥊 UFC: TBD vs TBD
 UID:ufc-572a0d5520d4775d@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:3
+SEQUENCE:4
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -152,21 +156,27 @@ ACTION:DISPLAY
 DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
-DESCRIPTION:Strickland vs Imavov\n\n• Sean Strickland vs Nassourdine Imav
- ov - Middleweight Title\n• Jorge Masvidal vs Mike Perry - Welterweight\n
- • Charles Jourdain vs Rob Font - Bantamweight\n\nVenue: Kia Center\, Orl
- ando\, FL United States\n\nhttps://www.ufc.com/event/ufc-337
+DESCRIPTION:Strickland vs Imavov 2\n\n• Sean Strickland vs Nassourdine Im
+ avov - Middleweight Title\n• Jorge Masvidal vs Mike Perry - Welterweight
+ \n• Caio Borralho vs Gregory Rodrigues - Middleweight\n• Anthony Wint 
+ vs Allen Frye Jr. - Heavyweight\n• Charles Jourdain vs Rob Font - Bantam
+ weight\n• Maycee Barber vs Carli Judice - Women's Flyweight\n• Ryan Ga
+ ndra vs Brunno Ferreira - Middleweight\n• Jéssica Andrade vs Tina Black
+  - Women's Strawweight\n• Luis Hernandez vs Mickey Gall - Middleweight\n
+ • Billy Quarantillo vs Adam Livingston - Lightweight\n• Mike Davis vs 
+ Richie Miranda - Lightweight\n\nVenue: Kia Center\, Orlando\, FL United St
+ ates\n\nhttps://www.ufc.com/event/ufc-337
 DTEND:20270221T030000Z
 LOCATION:Kia Center\, Orlando\, FL United States
 DTSTART:20270221T010000Z
-SUMMARY:🥊 UFC: Strickland vs Imavov
+SUMMARY:🥊 UFC: Strickland vs Imavov 2
 UID:ufc-0602e98b86472f1b@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -199,7 +209,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -218,10 +228,32 @@ SUMMARY:🥊 UFC: TBD vs TBD
 UID:ufc-07a774adc8baa903@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
+SEQUENCE:0
+COLOR:tomato
+CATEGORIES:Sports
+DTSTAMP:20261217T072451Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:
+TRIGGER:-PT30M
+END:VALARM
+DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-march-20-2027
+DTEND:20270320T220000Z
+LOCATION:The O2\, London United Kingdom
+DTSTART:20270320T200000Z
+SUMMARY:🥊 UFC: TBD vs TBD
+UID:ufc-80d6a61cb07784e6@build-calendar-events
+END:VEVENT
+BEGIN:VEVENT
 SEQUENCE:5
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261216T072312Z
+DTSTAMP:20261217T072451Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
