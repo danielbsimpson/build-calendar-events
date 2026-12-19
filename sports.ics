@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -101,7 +101,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -123,7 +123,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -142,10 +142,10 @@ SUMMARY:🥊 UFC: TBD vs TBD
 UID:ufc-572a0d5520d4775d@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:5
+SEQUENCE:6
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -158,13 +158,14 @@ TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Strickland vs Imavov 2\n\n• Sean Strickland vs Nassourdine Im
  avov - Middleweight Title\n• Jorge Masvidal vs Mike Perry - Welterweight
- \n• Caio Borralho vs Gregory Rodrigues - Middleweight\n• Charles Jourd
- ain vs Rob Font - Bantamweight\n• Maycee Barber vs Carli Judice - Women'
- s Flyweight\n• Ryan Gandra vs Brunno Ferreira - Middleweight\n• Jéssi
- ca Andrade vs Tina Black - Women's Strawweight\n• Luis Hernandez vs Mick
- ey Gall - Middleweight\n• Billy Quarantillo vs Adam Livingston - Lightwe
- ight\n• Mike Davis vs Richie Miranda - Lightweight\n\nVenue: Kia Center\
- , Orlando\, FL United States\n\nhttps://www.ufc.com/event/ufc-337
+ \n• Caio Borralho vs Gregory Rodrigues - Middleweight\n• Anthony Wint 
+ vs Allen Frye Jr. - Heavyweight\n• Charles Jourdain vs Rob Font - Bantam
+ weight\n• Maycee Barber vs Carli Judice - Women's Flyweight\n• Ryan Ga
+ ndra vs Brunno Ferreira - Middleweight\n• Jéssica Andrade vs Tina Black
+  - Women's Strawweight\n• Luis Hernandez vs Mickey Gall - Middleweight\n
+ • Billy Quarantillo vs Adam Livingston - Lightweight\n• Mike Davis vs 
+ Richie Miranda - Lightweight\n\nVenue: Kia Center\, Orlando\, FL United St
+ ates\n\nhttps://www.ufc.com/event/ufc-337
 DTEND:20270221T030000Z
 LOCATION:Kia Center\, Orlando\, FL United States
 DTSTART:20270221T010000Z
@@ -175,7 +176,7 @@ BEGIN:VEVENT
 SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -208,7 +209,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -230,7 +231,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -252,7 +253,7 @@ BEGIN:VEVENT
 SEQUENCE:5
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261218T072530Z
+DTSTAMP:20261219T072436Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
