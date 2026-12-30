@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -37,10 +37,10 @@ SUMMARY:🥊 UFC: Salkilld vs Saint Denis
 UID:ufc-6024b102d63e5b48@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:2
+SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -52,16 +52,17 @@ DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
 DESCRIPTION:Brady vs Bonfim\n\n• Sean Brady vs Gabriel Bonfim - Welterwei
- ght\n• Pat Sabatini vs Vinicius Oliveira - Featherweight\n• Neil Magny
-  vs Daniil Donchenko - Welterweight\n• Azamat Bekoev vs Eric McConico - 
- Middleweight\n• Yadier del Valle vs Ezra Elliot - Featherweight\n• Dam
- ian Piwowarczyk vs Felipe Franco - Light Heavyweight\n• Trent Miller vs 
- Nick Klein - Middleweight\n• Ramon Taveras vs Roman Puga - Featherweight
- \n• Jamall Emmers vs Ramiro Jimenez - Featherweight\n• Anna Melisano v
- s Marina Spasić - Women's Strawweight\n• Ty Miller vs Christopher Alvid
- rez - Welterweight\n• Smilla Sundell vs Melissa Mullins - Women's Bantam
- weight\n\nVenue: Meta APEX\, Las Vegas\, NV United States\n\nhttps://www.u
- fc.com/event/ufc-fight-night-january-23-2027
+ ght\n• Pat Sabatini vs Vinicius Oliveira - Featherweight\n• Curtis Bla
+ ydes vs Tyrell Fortune - Heavyweight\n• Neil Magny vs Daniil Donchenko -
+  Welterweight\n• Azamat Bekoev vs Eric McConico - Middleweight\n• Yadi
+ er del Valle vs Ezra Elliot - Featherweight\n• Damian Piwowarczyk vs Fel
+ ipe Franco - Light Heavyweight\n• Trent Miller vs Nick Klein - Middlewei
+ ght\n• Ramon Taveras vs Roman Puga - Featherweight\n• Jamall Emmers vs
+  Ramiro Jimenez - Featherweight\n• Anna Melisano vs Marina Spasić - Wom
+ en's Strawweight\n• Ty Miller vs Christopher Alvidrez - Welterweight\n
+ • Smilla Sundell vs Melissa Mullins - Women's Bantamweight\n\nVenue: Met
+ a APEX\, Las Vegas\, NV United States\n\nhttps://www.ufc.com/event/ufc-fig
+ ht-night-january-23-2027
 DTEND:20270124T030000Z
 LOCATION:Meta APEX\, Las Vegas\, NV United States
 DTSTART:20270124T010000Z
@@ -72,7 +73,7 @@ BEGIN:VEVENT
 SEQUENCE:2
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -101,7 +102,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -123,7 +124,7 @@ BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -145,7 +146,7 @@ BEGIN:VEVENT
 SEQUENCE:6
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -176,7 +177,7 @@ BEGIN:VEVENT
 SEQUENCE:3
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -206,10 +207,10 @@ SUMMARY:🥊 UFC: Rodriguez vs Garcia
 UID:ufc-8331963d8f29858d@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
-SEQUENCE:0
+SEQUENCE:1
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -220,18 +221,20 @@ ACTION:DISPLAY
 DESCRIPTION:
 TRIGGER:-PT30M
 END:VALARM
-DESCRIPTION:https://www.ufc.com/event/ufc-fight-night-february-27-2027
+DESCRIPTION:Fiziev vs Ribovics\n\n• Rafael Fiziev vs Esteban Ribovics - L
+ ightweight\n\nVenue: Meta APEX\, Las Vegas\, NV United States\n\nhttps://w
+ ww.ufc.com/event/ufc-fight-night-february-27-2027
 DTEND:20270228T030000Z
 LOCATION:Meta APEX\, Las Vegas\, NV United States
 DTSTART:20270228T010000Z
-SUMMARY:🥊 UFC: TBD vs TBD
+SUMMARY:🥊 UFC: Fiziev vs Ribovics
 UID:ufc-07a774adc8baa903@build-calendar-events
 END:VEVENT
 BEGIN:VEVENT
 SEQUENCE:0
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
@@ -253,7 +256,7 @@ BEGIN:VEVENT
 SEQUENCE:5
 COLOR:tomato
 CATEGORIES:Sports
-DTSTAMP:20261229T072518Z
+DTSTAMP:20261230T072438Z
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:
